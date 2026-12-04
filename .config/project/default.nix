@@ -1,8 +1,8 @@
+### All available options for this file are listed in
+### https://sellout.github.io/project-manager/options.xhtml
 {
   config,
-  flaky,
   lib,
-  supportedSystems,
   ...
 }: {
   project = {
@@ -10,40 +10,17 @@
     summary = "Inheritance-based faces for Emacs";
   };
 
-  ## dependency management
-  services.renovate.enable = true;
-
-  ## development
-  programs = {
-    direnv.enable = true;
-    git.enable = true;
-  };
-
   ## formatting
-  editorconfig.enable = true;
-  programs = {
-    treefmt.enable = true;
-    vale = {
-      enable = true;
-      vocab.${config.project.name}.accept = [
-        "dired"
-        "docstring"
-        "Fira"
-        "speedbar"
-      ];
-    };
-  };
-
-  ## CI
-  services.garnix.enable = true;
+  programs.vale.vocab.${config.project.name}.accept = [
+    "dired"
+    "docstring"
+    "Fira"
+    "speedbar"
+  ];
 
   ## publishing
-  services.flakehub = {
-    enable = true;
-    name = lib.mkForce "sellout/emacs-extended-faces";
-  };
-  services.github = {
-    enable = true;
-    settings.repository.name = lib.mkForce "emacs-extended-faces";
-  };
+  services.flakehub.name = lib.mkForce "sellout/emacs-extended-faces";
+  services.github.settings.repository.name = lib.mkForce "emacs-extended-faces";
+  services.github.settings.repository.private = false;
+  services.github.settings.repository.topics = [];
 }
