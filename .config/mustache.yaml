@@ -3,7 +3,8 @@
     {
       description: "A hierarchy of Emacs faces to make it easier to define themes.",
       name: "extended-faces",
-      repo: "sellout/emacs-extended-faces",
+      owner: "sellout",
+      repo: "emacs-extended-faces",
       summary: "Inheritance-based faces for Emacs",
     },
   type: { name: "emacs-lisp" },
