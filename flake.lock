@@ -103,11 +103,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796426708,
-        "narHash": "sha256-92+jclLvnLsnsqBckB/Pc9/R5yxl4a6OJQasskSUSMU=",
+        "lastModified": 1796628739,
+        "narHash": "sha256-NTlFZK/f+ZaqM3xTs1Y3kdvWUgmPtUaxPqKwMie6Wj4=",
         "owner": "sellout",
         "repo": "flaky",
-        "rev": "911e6e30e61baa4ab8b9546c13552eb20ec37df5",
+        "rev": "b06e8af4f8660612a6c85be2d4f9ec34bbdfee4c",
         "type": "github"
       },
       "original": {
